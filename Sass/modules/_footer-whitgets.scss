@@ -1,0 +1,78 @@
+@use '../theme/theme-light' as *;
+@use '../theme/tokens' as *;
+
+.footer{
+    &__col{
+        display: flex;
+        flex-direction: column;
+        gap: $space-sm;
+        &--brand{
+            max-width: 30ch;
+        }
+    }
+    &__logo{
+        display: inline-flex;
+        align-items: center;
+        justify-content: flex-start;
+        color: #fff;
+        font-family: $font-display;
+        font-size: $fs-h3;
+        line-height: $lh-none;
+    }
+    &__logo-img{
+        width: 80%;
+    }
+
+    &__description{
+        font-size: $fs-specs;
+        line-height: $lh-specs;
+        color: rgba($color-bg, 0.7);
+    }
+    &__title{
+        font-family: $font-display;
+        font-size: $fs-btn;
+        font-weight: $fw-regular;
+        letter-spacing: $ls-btn;
+        color: #fff;
+    }
+    &__list{
+        display: flex;
+        flex-direction: column;
+        gap: $space-xs;
+    }
+    &__item{
+        font-size: $fs-specs;
+        color: rgba($color-bg, 0.7);
+    }
+    &__link{
+        color: rgba($color-bg, 0.7);
+        transition: color $transition-base;
+        &:hover{
+            color: #fff;
+        }
+    }
+    &__payments{
+        display: flex;
+        flex-wrap: wrap;
+        gap: $space-xs;
+    }
+    &__payment-badge{
+        font-family: $font-display;
+        font-size: $fs-tag;
+        letter-spacing: $ls-tag;
+        color: $color-bg;
+        background-color: rgba($color-bg, 0.12);
+        border: $border-width solid rgba($color-bg, 0.25);
+        padding: 4px 10px;
+    }
+    &__copyright,
+    &__developer{
+        font-family: $font-display;
+        font-size: $fs-tag;
+        letter-spacing: $ls-tag;
+        color: rgba($color-bg, 0.65);
+    }
+    &__rights{
+        color: rgba($color-bg, 0.5);
+    }
+}

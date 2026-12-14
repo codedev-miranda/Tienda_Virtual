@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://kit.fontawesome.com/c82bca5b50.js" crossorigin="anonymous"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Monomaniac+One&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="Sass/style.css">
+    <title>Tienda</title>
+</head>
+<body>
+    <header class="header">
+        <div class="navbar">
+            <a class="navbar__brand" href="index.html">
+                <img class="navbar__logo" src="assets/img/logo/Logo tecnológico NexaTech con órbita azul.png" alt="Logo de la tienda">
+            </a>
+            <button class="navbar__toggle" id="menuToggle" type="button" aria-label="Abrir menú" aria-expanded="false">
+                    <i class="fa-solid fa-bars"></i>
+            </button>
+            <nav class="navbar__nav">
+                <ul class="navbar__list">
+                    <li class="navbar__item">
+                        <a class="navbar__link navbar__link--active" href="index.html">Inicio</a>
+                    </li>
+
+                    <li class="navbar__item">
+                        <a class="navbar__link" href="store.html">Tienda</a>
+                    </li>
+
+                    <li class="navbar__item">
+                        <a class="navbar__link" href="about.html">Nosotros</a>
+                    </li>
+
+                    <li class="navbar__item">
+                        <a class="navbar__link" href="contact.html">Contáctanos</a>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="navbar__actions">
+
+                <a class="navbar__action-link navbar__action-link--cart" href="#" aria-label="Carrito">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span class="navbar__cart-count" id="cartCount">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+    <main class="store-grid">
+        <aside class="filters">
+            <form class="filters__form" id="filtersForm">
+                <fieldset class="filters__group">
+                    <legend class="filters__title">
+                        Categorías
+                    </legend>
+                    <label class="filters__option">
+                        <input class="filters__radio" type="radio" name="category" value="todos" checked>Todos
+                    </label>
+                    <label class="filters__option">
+                        <input class="filters__radio" type="radio" name="category" value="laptops">Laptops
+                    </label>
+                    <label class="filters__option">
+                        <input class="filters__radio" type="radio" name="category" value="pcs">PCs Escritorio
+                    </label>
+                    <label class="filters__option">
+                        <input class="filters__radio" type="radio" name="category" value="celulares">Celulares
+                    </label>
+                    <label class="filters__option">
+                        <input class="filters__radio" type="radio" name="category" value="perifericos">Periféricos
+                    </label>
+                </fieldset>
+                <fieldset class="filters__group">
+                    <legend class="filters__title">
+                        Marca
+                    </legend>
+                    <label class="filters__option">
+                        <input class="filters__checkbox" type="checkbox" name="brand" value="asus" >Asus
+                    </label>
+                    <label class="filters__option">
+                        <input class="filters__checkbox" type="checkbox" name="brand" value="lenovo">Lenovo
+                    </label>
+                    <label class="filters__option">
+                        <input class="filters__checkbox" type="checkbox" name="brand" value="samsung">Samsung
+                    </label>
+                    <label class="filters__option">
+                        <input class="filters__checkbox" type="checkbox" name="brand" value="iphone">iPhone
+                    </label>
+                    <label class="filters__option">
+                        <input class="filters__checkbox" type="checkbox" name="brand" value="logitech">Logitech
+                    </label>
+                </fieldset>
+                <fieldset class="filters__group">
+                    <legend class="filters__title">
+                        Rango de precio
+                    </legend>
+                    <div class="filters__price-inputs">
+                        <input class="filters__input" type="number" name="min-price" placeholder="0" min="0">
+                        <input class="filters__input" type="number" name="max-price" placeholder="6000" min="0">
+                    </div>
+                </fieldset>
+                <div class="filters__actions">
+                    <button class="btn filters__btn btn--primary" type="submit">APLICAR FILTRO</button>
+                    <button class="btn filters__btn btn--secondary" type="reset">LIMPIAR TODO</button>
+                </div>
+            </form>
+        </aside>
+        <section class="catalog">
+            <div class="catalog__header">
+                <div class="catalog__top">
+                    <h1 class="catalog__title">PRODUCTOS</h1>
+                    <span class="catalog__count" id="catalogCount">Mostrando 0 de 0 Productos</span>
+                </div>
+                <div class="catalog__controls">
+                    <input class="catalog__search" id="searchInput" type="search" placeholder="Buscar laptop, celular, mouse..." aria-label="Buscar productos">
+                    <select class="catalog__sort" id="sortSelect" aria-label="Ordenar productos">
+                        <option value="featured">Orden destacado</option>
+                        <option value="price-asc">Precio: menor a mayor</option>
+                        <option value="price-desc">Precio: mayor a menor</option>
+                    </select>
+                </div>
+            </div>
+            <div class="catalog__grid" id="catalogBox">
+                
+            </div>
+            <nav class="catalog__pagination" id="catalogPagination">
+                <span class="catalog__page-info" id="pageInfo">
+                    Página - de -
+                </span>
+
+                <div class="catalog__page-buttons" id="pageButtons">
+
+                </div>
+            </nav>
+        </section>
+        <aside class="cart" id="cart">
+            <div class="cart__header">
+                <h2 class="cart__title">Tu carrito</h2>
+            </div>
+            <div class="cart__items" id="cartItems">
+                <p>Aún no agregas Productos</p>
+            </div>
+            <hr class="cart__divider">
+            <form class="cart__shipping" id="shippingForm">
+                <h3 class="cart__subtitle">Cotizador de envío</h3>
+                <div class="cart__shipping-options">
+                    <label class="cart__shipping-option">
+                        <div class="cart__shipping-label">
+                            <input class="cart__radio" type="radio" name="shipping" value="0">
+                            <span>Recojo en tienda</span>
+                        </div>
+                        <span class="cart__shipping-price">S/ 0.00</span>
+                    </label>
+                    <label class="cart__shipping-option">
+                        <div class="cart__shipping-label">
+                            <input class="cart__radio" type="radio" name="shipping" value="5">
+                            <span>Envio Local</span>
+                        </div>
+                        <span class="cart__shipping-price">S/ 5.00</span>
+                    </label>
+                    <label class="cart__shipping-option">
+                        <div class="cart__shipping-label">
+                            <input class="cart__radio" type="radio" name="shipping" value="15">
+                            <span>Envio Nacional</span>
+                        </div>
+                        <span class="cart__shipping-price">S/ 15.00</span>
+                    </label>
+                </div>
+            </form>
+            <div class="cart__summary">
+                <div class="cart__summary-row">
+                    <span class="cart__summary-label">Subtotal</span>
+                    <span class="cart__summary-value" id="cartSubtotal">S/ 0.00</span>
+                </div>
+                <div class="cart__summary-row">
+                    <span class="cart__summary-label">Costo Envío</span>
+                    <span class="cart__summary-value" id="cartShipping">S/ 0.00</span>
+                </div>
+                <div class="cart__summary-row cart__summary-row--total">
+                    <span class="cart__summary-label">Total</span>
+                    <span class="cart__summary-value" id="cartTotal">S/ 0.00</span>
+                </div>
+                <button class="btn btn--primary btn--full cart__chekout-btn" type="button">FINALIZAR PEDIDO</button>
+            </div>
+        </aside>
+    </main>
+    <footer class="footer">
+        <div class="footer__top">
+            <div class="footer__col footer__col--brand">
+                <a class="footer__logo" href="index.html">
+                    <img class="footer__logo-img" src="assets/img/banners/Logotipo NexaTech en azul y blanco (1).webp" alt="logo-empresa">
+                </a>
+                <p class="footer__description">
+                    Tu tienda especialista en laptops, PCs, celulares y periféricos con envíos a todo el Perú.
+                </p>
+            </div>
+            <div class="footer__col">
+                <h3 class="footer__title">ENLACES RÁPIDOS</h3>
+                <nav class="footer__nav">
+                    <ul class="footer__list">
+                        <li class="footer__item">
+                            <a class="footer__link" href="index.html">Inicio</a>
+                        </li>
+                        <li class="footer__item">
+                            <a class="footer__link" href="store.html">Tienda</a>
+                        </li>
+                        <li class="footer__item">
+                            <a class="footer__link" href="about.html">Nosotros</a>
+                        </li>
+                        <li class="footer__item">
+                            <a class="footer__link" href="contact.html">Contáctanos</a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="footer__col">
+                <h3 class="footer__title">HORARIO Y ZONAS</h3>
+                <ul class="footer__list">
+                    <li class="footer__item">Lun - Vie: 9:00 AM - 7:00 PM</li>
+                    <li class="footer__item">Sábados: 9:30 AM - 3:00 PM</li>
+                    <li class="footer__item">Recojo en Tienda: S/ 0.00</li>
+                    <li class="footer__item">Envío Local: S/ 5.00</li>
+                    <li class="footer__item">Envío Provincia: S/ 15.00</li>
+                </ul>
+            </div>
+            <div class="footer__col">
+                <h3 class="footer__title">MÉTODOS DE PAGO ACEPTADOS</h3>
+                <ul class="footer__payments">
+                    <li class="footer__payment-badge">VISA</li>
+                    <li class="footer__payment-badge">MASTERCARD</li>
+                    <li class="footer__payment-badge">YAPE</li>
+                    <li class="footer__payment-badge">PLIN</li>
+                    <li class="footer__payment-badge">TRANSFERENCIA</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer__bottom">
+            <p class="footer__copyright">
+                © 2026 text_text PERÚ - <span class="footer__rights">Todos los derechos reservados</span>
+            </p>
+            <span class="footer__developer">Desarrollador: Miranda Torres Cristofer</span>
+        </div>
+    </footer>
+
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>

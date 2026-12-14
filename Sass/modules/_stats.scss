@@ -1,0 +1,44 @@
+@use '../theme/theme-light' as *;
+@use '../theme/tokens' as *;
+
+.stats{
+    width: 100%;
+    margin: 0 auto;
+    background-color: $color-bg;
+    &__grid{
+        width: 90%;
+        margin: $space-xl auto;
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: $space-md;
+        align-items: center;
+        @media (max-width: 900px) {
+            grid-template-columns: repeat(2, 1fr);
+        }
+        @media (max-width: 520px) {
+            grid-template-columns:  1fr;
+        }
+    }
+    &__title{
+        color: $color-text;
+    }
+    &__card{
+         background-color: #fff;
+         border: $border-width solid rgba($color-text, 0.1);
+         padding: $space-md;
+         display: flex;
+         flex-direction: column;
+         gap: $space-xs;
+    }
+    &__number{
+        font-family: $font-display;
+        font-size: $fs-h2;
+        line-height: $lh-none;
+        color: $color-primary;
+    }
+    &__label{
+        font-size: $fs-specs;
+        line-height: $lh-specs;
+        color: rgba($color-text, 0.75);
+    }
+}

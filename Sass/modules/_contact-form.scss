@@ -1,0 +1,50 @@
+@use '../theme/theme-light' as *;
+@use '../theme/tokens' as *;
+
+.contact-form{
+    background-color: #fff;
+    border: $border-width solid rgba($color-text, 0.1);
+    padding: $space-lg;
+    display: flex;
+    flex-direction: column;
+    gap: $space-md;
+    &__title{
+        font-family: $font-heading;
+        color: $color-text;
+    }
+    &__body{
+        display: flex;
+        flex-direction: column;
+        gap: $space-sm;
+    }
+    &__label{
+        font-size: $fs-specs;
+        font-weight: 600;
+        color: $color-text;
+    }
+    &__input,
+    &__textarea{
+        width: 100%;
+        padding: 12px 14px;
+        border: $border-width solid rgba($color-text, 0.2);
+        background-color: $color-bg;
+        color: $color-text;
+        font-family: $font-primary;
+        font-size: $fs-specs;
+        transition: border-color $transition-base;
+        &::placeholder{
+            color: rgba($color-text, 0.45);
+        }
+        &:focus{
+            outline: none;
+            border-color: $color-primary;
+        }
+    }
+    &__textarea{
+        resize: vertical;
+        min-height: 130px;
+    }
+    &__btn{
+        margin-top: $space-xs;
+    }
+}

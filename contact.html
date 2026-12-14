@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Monomaniac+One&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/c82bca5b50.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="Sass/style.css">
+    <title>Contáctos</title>
+</head>
+<body>
+    <header class="header">
+        <div class="navbar">
+            <a class="navbar__brand" href="index.html">
+                <img class="navbar__logo" src="assets/img/logo/Logo tecnológico NexaTech con órbita azul.png" alt="Logo de la tienda">
+            </a>
+            <button class="navbar__toggle" id="menuToggle" type="button" aria-label="Abrir menú" aria-expanded="false">
+                    <i class="fa-solid fa-bars"></i>
+            </button>
+            <nav class="navbar__nav">
+                <ul class="navbar__list">
+                    <li class="navbar__item">
+                        <a class="navbar__link navbar__link--active" href="index.html">Inicio</a>
+                    </li>
+
+                    <li class="navbar__item">
+                        <a class="navbar__link" href="store.html">Tienda</a>
+                    </li>
+
+                    <li class="navbar__item">
+                        <a class="navbar__link" href="about.html">Nosotros</a>
+                    </li>
+
+                    <li class="navbar__item">
+                        <a class="navbar__link" href="contact.html">Contáctanos</a>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="navbar__actions">
+                <a class="navbar__action-link navbar__action-link--cart" href="#" aria-label="Carrito">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span class="navbar__cart-count" id="cartCount">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+    <main class="contact">
+        <section class="contact-hero">
+            <h1 class="contact-hero__title">Contáctanos</h1>
+            <p class="contact-hero__description">
+                Compromiso real en cada compra, asesoría y envío a todo el país.
+            </p>
+        </section>
+
+        <div class="contact__container">
+            <section class="contact-form">
+                <h2 class="contact-form__title">Envíanos un mensaje</h2>
+                <form class="contact-form__body" id="contactForm">
+                    <div class="contact-form__group">
+                        <label class="contact-form__label" for="contactName">Nombre completo</label>
+                        <input class="contact-form__input" type="text" id="contactName" name="name" placeholder="Ingresa tu nombre" required>
+                    </div>
+
+                    <div class="contact-form__group">
+                        <label class="contact-form__label" for="contactEmail">Correo Electrónico</label>
+                        <input class="contact-form__input" type="email" id="contactEmail" name="email" placeholder="ejemplo@correo.com" required>
+                    </div>
+
+                    <div class="contact-form__group">
+                        <label class="contact-form__label" for="contactPhone">Teléfono / WhatsApp</label>
+                        <input class="contact-form__input" type="tel" id="contactPhone" name="phone" placeholder="+51 999 999 999">
+                    </div>
+
+                    <div class="contact-form__group">
+                        <label class="contact-form__label" for="contactSubject">Asunto</label>
+                        <input class="contact-form__input" type="text" id="contactSubject" name="subject" placeholder="Ingresa el asunto de tu consulta" required>
+                    </div>
+
+                    <div class="contact-form__group">
+                        <label class="contact-form__label" for="contactMessage">Mensaje</label>
+                        <textarea class="contact-form__textarea" id="contactMessage" name="message" rows="5" placeholder="Escribe tu mensaje aquí..." required></textarea>
+                    </div>
+
+                    <button class="btn btn--primary btn--full contact-form__btn" type="submit">ENVIAR MENSAJE</button>
+                </form>
+            </section>
+
+            <aside class="contact-info">
+                <article class="contact-info__card">
+                    <h2 class="contact-info__title">Atención Directa</h2>
+                    <ul class="contact-info__list">
+                        <li class="contact-info__item">
+                            <span class="contact-info__icon">
+                                <i class="fa-brands fa-whatsapp"></i>
+                            </span>
+                            <div class="contact-info__text">
+                                <span class="contact-info__label">WhatsApp:</span>
+                                <a class="contact-info__link" href="https://wa.me/51940770065">+51 940 770 065</a>
+                            </div>
+                        </li>
+                        <li class="contact-info__item">
+                            <span class="contact-info__icon">
+                                <i class="fa-solid fa-envelope"></i>
+                            </span>
+                            <div class="contact-info__text">
+                                <span class="contact-info__label">Email:</span>
+                                <a class="contact-info__link" href="mailto:contacto@tienda.com">contacto@tienda.com</a>
+                            </div>
+                        </li>
+                        <li class="contact-info__item">
+                            <span class="contact-info__icon">
+                                <i class="fa-solid fa-clock"></i>
+                            </span>
+                            <div class="contact-info__text">
+                                <span class="contact-info__label">Horario:</span>
+                                <p class="contact-info__schedule">Lun - Vie: 9:00 AM - 7:00 PM</p>
+                                <p class="contact-info__schedule">Sábados: 9:30 AM - 3:00 PM</p>
+                            </div>
+                        </li>
+                    </ul>
+                </article>
+
+                <article class="contact-info__card">
+                    <h2 class="contact-info__title">Zonas de Envío</h2>
+                    <ul class="contact-info__zones">
+                        <li class="contact-info__zone">
+                            <span class="contact-info__zone-name">Recojo en Tienda</span>
+                            <span class="contact-info__zone-price">S/ 0.00</span>
+                        </li>
+                        <li class="contact-info__zone">
+                            <span class="contact-info__zone-name">Envío Local</span>
+                            <span class="contact-info__zone-price">S/ 5.00</span>
+                        </li>
+                        <li class="contact-info__zone">
+                            <span class="contact-info__zone-name">Envío Provincia</span>
+                            <span class="contact-info__zone-price">S/ 15.00</span>
+                        </li>
+                    </ul>
+                </article>
+
+                <article class="contact-info__card contact-info__card--map">
+                    <h2 class="contact-info__title">MAPA UBICACIÓN</h2>
+                    <div class="contact-info__map">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31479.164525363332!2d-77.52560166660788!3d-9.517802446162019!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x91a90d0e2fd69969%3A0x89950cf26668d6be!2sHuaraz!5e0!3m2!1ses!2spe!4v1796867526733!5m2!1ses!2spe" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" class="contact-info__iframe"></iframe>
+                    </div>
+                </article>
+            </aside>
+        </div>
+
+        <section class="faq">
+            <h2 class="faq__title">PREGUNTAS FRECUENTES</h2>
+            <div class="faq__list">
+                <details class="faq__item" open>
+                    <summary class="faq__question">¿Cuál es el tiempo de envío?</summary>
+                    <p class="faq__answer">
+                        Los envíos locales se entregan dentro de las 24 horas hábiles (S/ 5.00). Los envíos a provincia demoran entre 2 y 4 días hábiles mediante agencia asegurada (S/ 15.00).
+                    </p>
+                </details>
+
+                <details class="faq__item">
+                    <summary class="faq__question">¿Cómo solicito una garantía?</summary>
+                    <p class="faq__answer">
+                        Todos nuestros equipos cuentan con 12 meses de garantía oficial de fábrica presentando tu boleta o factura electrónica en tienda o vía soporte técnico.
+                    </p>
+                </details>
+
+                <details class="faq__item">
+                    <summary class="faq__question">¿Tienen tienda física?</summary>
+                    <p class="faq__answer">
+                        Sí, contamos con local físico disponible para recojo inmediato sin costo adicional y asesoría personalizada en nuestro horario de atención.
+                    </p>
+                </details>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="footer__top">
+            <div class="footer__col footer__col--brand">
+                <a class="footer__logo" href="index.html">
+                    <img class="footer__logo-img" src="assets/img/banners/Logotipo NexaTech en azul y blanco (1).webp" alt="logo-empresa">
+                </a>
+                <p class="footer__description">
+                    Tu tienda especialista en laptops, PCs, celulares y periféricos con envíos a todo el Perú.
+                </p>
+            </div>
+            <div class="footer__col">
+                <h3 class="footer__title">ENLACES RÁPIDOS</h3>
+                <nav class="footer__nav">
+                    <ul class="footer__list">
+                        <li class="footer__item">
+                            <a class="footer__link" href="index.html">Inicio</a>
+                        </li>
+                        <li class="footer__item">
+                            <a class="footer__link" href="store.html">Tienda</a>
+                        </li>
+                        <li class="footer__item">
+                            <a class="footer__link" href="about.html">Nosotros</a>
+                        </li>
+                        <li class="footer__item">
+                            <a class="footer__link" href="contact.html">Contáctanos</a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="footer__col">
+                <h3 class="footer__title">HORARIO Y ZONAS</h3>
+                <ul class="footer__list">
+                    <li class="footer__item">Lun - Vie: 9:00 AM - 7:00 PM</li>
+                    <li class="footer__item">Sábados: 9:30 AM - 3:00 PM</li>
+                    <li class="footer__item">Recojo en Tienda: S/ 0.00</li>
+                    <li class="footer__item">Envío Local: S/ 5.00</li>
+                    <li class="footer__item">Envío Provincia: S/ 15.00</li>
+                </ul>
+            </div>
+            <div class="footer__col">
+                <h3 class="footer__title">MÉTODOS DE PAGO ACEPTADOS</h3>
+                <ul class="footer__payments">
+                    <li class="footer__payment-badge">VISA</li>
+                    <li class="footer__payment-badge">MASTERCARD</li>
+                    <li class="footer__payment-badge">YAPE</li>
+                    <li class="footer__payment-badge">PLIN</li>
+                    <li class="footer__payment-badge">TRANSFERENCIA</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer__bottom">
+            <p class="footer__copyright">
+                © 2026 text_text PERÚ - <span class="footer__rights">Todos los derechos reservados</span>
+            </p>
+            <span class="footer__developer">Desarrollador: Miranda Torres Cristofer</span>
+        </div>
+    </footer>
+
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>

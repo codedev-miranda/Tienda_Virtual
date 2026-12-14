@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Monomaniac+One&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/c82bca5b50.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="Sass/style.css">
+    <title>Inicio</title>
+</head>
+<body>
+    <header class="header">
+        <div class="navbar">
+            <a class="navbar__brand" href="index.html">
+                <img class="navbar__logo" src="assets/img/logo/Logo tecnológico NexaTech con órbita azul.png" alt="Logo de la tienda">
+            </a>
+            <button class="navbar__toggle" id="menuToggle" type="button" aria-label="Abrir menú" aria-expanded="false">
+                    <i class="fa-solid fa-bars"></i>
+            </button>
+            <nav class="navbar__nav">
+                <ul class="navbar__list">
+                    <li class="navbar__item">
+                        <a class="navbar__link" href="index.html">Inicio</a>
+                    </li>
+                    <li class="navbar__item">
+                        <a class="navbar__link" href="store.html">Tienda</a>
+                    </li>
+                    <li class="navbar__item">
+                        <a class="navbar__link" href="about.html">Nosotros</a>
+                    </li>
+                    <li class="navbar__item">
+                        <a class="navbar__link" href="contact.html">Contáctanos</a>
+                    </li>
+                </ul>
+            </nav>
+            <div class="navbar__actions">
+                <a class="navbar__action-link navbar__action-link--cart" href="store.html#cart" aria-label="Carrito">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span class="navbar__cart-count" id="cartCount">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+    <main class="home">
+        <section class="hero">
+            <div class="hero__content">
+                <h1 class="hero__title">
+                    Mejor equipo
+                    <span class="hero__title-highlight">Más potencia</span>
+                </h1>
+                <p class="hero__description">
+                    Computadoras, componentes, periféricos y celulares de las mejores marcas, con garantía y envío rápido a todo el país.
+                </p>
+                <div class="hero__buttons">
+                    <a class="btn hero__btn btn--primary" href="store.html">Ver Catálogo</a>
+                    <a class="btn hero__btn btn--secondary" href="store.html#cart">Cotizar Envío</a>
+                </div>
+            </div>
+        </section>
+        <section class="bestsellers">
+            <div class="bestsellers__content">
+                <h2 class="bestsellers__title">Los Mas Vendidos de la semana</h2>
+                <p class="bestsellers__description">
+                    Equipos y accesorios favoritos por nuestros clientes en todo el Perù. Filtra por categoria para explotar el ranking.
+                </p>
+            </div>
+
+            <div class="bestsellers__slider">
+                <button class="bestsellers__arrow bestsellers__arrow--prev" type="button" aria-label="Anterior">
+                    <i class="fa-solid fa-chevron-left"></i>
+                </button>
+
+                <div class="bestsellers__cards" id="bestProdBox">
+                </div>
+
+                <button class="bestsellers__arrow bestsellers__arrow--next" type="button" aria-label="Siguiente">
+                    <i class="fa-solid fa-chevron-right"></i>
+                </button>
+            </div>
+        </section>
+        <section class="benefits">
+            <div class="benefits__container">
+                <article class="benefits__card">
+                    <span class="benefits__number">
+                        01
+                    </span>
+                    <div class="benefits__content">
+                        <span class="benefits__tag">ZONA // TIENDA</span>
+                        <h3 class="benefits__title">
+                            Recojo en Tienda 
+                            <span class="benefits__price">S/ 0.00</span>
+                        </h3>
+                        <p class="benefits__description">
+                            Retiro inmediato sin costo adicional en local.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="benefits__card">
+                    <span class="benefits__number">
+                        02
+                    </span>
+                    <div class="benefits__content">
+                        <span class="benefits__tag">ZONA // LOCAL</span>
+                        <h3 class="benefits__title">
+                            Envio Local
+                            <span class="benefits__price">S/ 5.00</span>
+                        </h3>
+                        <p class="benefits__description">
+                            Entrega express dentro de la ciudad en 24h.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="benefits__card">
+                    <span class="benefits__number">
+                        03 
+                    </span>
+                    <div class="benefits__content">
+                        <span class="benefits__tag">ZONA // PROVINCIA</span>
+                        <h3 class="benefits__title">
+                            Envío a Provincia
+                            <span class="benefits__price">S/ 15.00</span>
+                        </h3>
+                        <p class="benefits__description">
+                            Despacho asegurado por agencia a nivel nacional.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="benefits__card benefits__card--highlight">
+                    <span class="benefits__number benefits__number--check">
+                        ✓
+                    </span>
+                    <div class="benefits__content">
+                        <span class="benefits__tag">RESPALDO // 100%</span>
+                        <h3 class="benefits__title">
+                            Garantía Oficial 12 Meses / Pago Seguro
+                        </h3>
+                        <p class="benefits__description">
+                            Equipos sellados con boleta o factura electrónica.            
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <section class="categories">
+            <div class="categories__header">
+                <div class="categories__heading">
+                    <h2 class="categories__title">Explorar por categorías</h2>
+                    <p class="categories__description">
+                        Selecciona una línea de hardware para filtrar directamente en la tienda.
+                    </p>
+                </div>
+                <span class="categories__total">4 CATEGORÍAS</span>
+            </div>
+
+            <div class="categories__grid">
+                <article class="categories__card categories__card--featured" data-category="laptops">
+                    <div class="categories__card-top">
+                        <span class="categories__tag">DESTACADA</span>
+                        <span class="categories__count">24 productos</span>
+                    </div>
+                    <img class="categories__img" src="assets/img/banners/Laptop gaming futurista con iluminación RGB.png" alt="Laptops de alto rendimiento">
+                    <div class="categories__body">
+                        <h3 class="categories__card-title">Laptops</h3>
+                        <p class="categories__card-description">
+                            Portátiles de alto rendimiento con procesadores Intel Core, AMD Ryzen y gráficas RTX dedicadas.
+                        </p>
+                    </div>
+                    <div class="categories__card-footer">
+                        <a class="categories__link" href="store.html">Ver Categoría →</a>
+                        <span class="categories__price">DESDE S/ 1,900.00</span>
+                    </div>
+                </article>
+
+                <article class="categories__card categories__card--horizontal" data-category="pcs">
+                    <div class="categories__body">
+                        <span class="categories__count">18 productos</span>
+                        <h3 class="categories__card-title">PC</h3>
+                        <p class="categories__card-description">
+                            Computadoras de escritorio ensambladas y estaciones de trabajo con componentes actualizables para gaming y diseño.
+                        </p>
+                        <a class="categories__link" href="store.html">Ver Categoría →</a>
+                    </div>
+                    <img class="categories__img" src="assets/img/banners/Configuración gaming RGB futurista.png" alt="Computadoras de escritorio">
+                </article>
+
+                <article class="categories__card" data-category="celulares">
+                    <div class="categories__card-top">
+                        <span class="categories__count">34 productos</span>
+                    </div>
+                    <img class="categories__img" src="assets/img/banners/Presentación del REDMAGIC 12 Pro.png" alt="Celulares y smartphones">
+                    <div class="categories__body">
+                        <h3 class="categories__card-title">Celulares</h3>
+                        <p class="categories__card-description">
+                            Smartphones de última generación con pantallas de alta tasa de refresco, cámaras pro y carga rápida.
+                        </p>
+                    </div>
+                    <div class="categories__card-footer">
+                        <a class="categories__link" href="store.html">Ver Categoría →</a>
+                    </div>
+                </article>
+
+                <article class="categories__card" data-category="perifericos">
+                    <div class="categories__card-top">
+                        <span class="categories__count">34 productos</span>
+                    </div>
+                    <img class="categories__img" src="assets/img/banners/Set gaming RGB futurista.png" alt="Periféricos gamer">
+                    <div class="categories__body">
+                        <h3 class="categories__card-title">Periféricos</h3>
+                        <p class="categories__card-description">
+                            Teclados mecánicos, mouse de alta precisión, monitores y audífonos para completar tu setup.
+                        </p>
+                    </div>
+                    <div class="categories__card-footer">
+                        <a class="categories__link" href="store.html">Ver Categoría →</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <aside class="promo">
+            <div class="promo__content">
+                <span class="promo__tag">
+                    OFERTA DEL MES // SETUP GAMER
+                </span>
+                <div class="promo__text">
+                    <h2 class="promo__title">
+                        ARMA TU SETUP GAMER CON 15% DE DESCUENTO EN PERIFÉRICOS
+                    </h2>
+                    <p class="promo__description">
+                        Combina tu laptop o PC de escritorio con teclados mecánicos, mouse inalámbricos y monitores de alta tasa de refresco. Calcula el envío directo a tu ciudad en el carrito.
+                    </p>
+                </div>
+                <div class="promo__actions">
+                    <a class="btn promo__btn btn--primary" href="store.html">Ir a la tienda →</a>
+                    <small class="promo__note">* Válido en compras online y recojo en tienda</small>
+                </div>
+            </div>
+            <img class="promo__img" src="assets/img/banners/dec_gamer.webp" alt="Setup gamer con laptop y periféricos">
+        </aside>
+    </main>
+    <footer class="footer">
+        <div class="footer__top">
+            <div class="footer__col footer__col--brand">
+                <a class="footer__logo" href="index.html">
+                    <img class="footer__logo-img" src="assets/img/banners/Logotipo NexaTech en azul y blanco (1).webp" alt="logo-empresa">
+                </a>
+                <p class="footer__description">
+                    Tu tienda especialista en laptops, PCs, celulares y periféricos con envíos a todo el Perú.
+                </p>
+            </div>
+            <div class="footer__col">
+                <h3 class="footer__title">ENLACES RÁPIDOS</h3>
+                <nav class="footer__nav">
+                    <ul class="footer__list">
+                        <li class="footer__item">
+                            <a class="footer__link" href="index.html">Inicio</a>
+                        </li>
+                        <li class="footer__item">
+                            <a class="footer__link" href="store.html">Tienda</a>
+                        </li>
+                        <li class="footer__item">
+                            <a class="footer__link" href="about.html">Nosotros</a>
+                        </li>
+                        <li class="footer__item">
+                            <a class="footer__link" href="contact.html">Contáctanos</a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="footer__col">
+                <h3 class="footer__title">HORARIO Y ZONAS</h3>
+                <ul class="footer__list">
+                    <li class="footer__item">Lun - Vie: 9:00 AM - 7:00 PM</li>
+                    <li class="footer__item">Sábados: 9:30 AM - 3:00 PM</li>
+                    <li class="footer__item">Recojo en Tienda: S/ 0.00</li>
+                    <li class="footer__item">Envío Local: S/ 5.00</li>
+                    <li class="footer__item">Envío Provincia: S/ 15.00</li>
+                </ul>
+            </div>
+            <div class="footer__col">
+                <h3 class="footer__title">MÉTODOS DE PAGO ACEPTADOS</h3>
+                <ul class="footer__payments">
+                    <li class="footer__payment-badge">VISA</li>
+                    <li class="footer__payment-badge">MASTERCARD</li>
+                    <li class="footer__payment-badge">YAPE</li>
+                    <li class="footer__payment-badge">PLIN</li>
+                    <li class="footer__payment-badge">TRANSFERENCIA</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer__bottom">
+            <p class="footer__copyright">
+                © 2026 text_text PERÚ - <span class="footer__rights">Todos los derechos reservados</span>
+            </p>
+            <span class="footer__developer">Desarrollador: Miranda Torres Cristofer</span>
+        </div>
+    </footer>
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,174 @@
+@use '../theme/theme-light' as *;
+@use '../theme/tokens' as *;
+
+.cart{
+    grid-area: cart;
+    background-color: #fff;
+    border: $border-width solid $color-text;
+    padding: $space-md;
+    display: flex;
+    flex-direction: column;
+    gap: $space-md;
+    position: sticky;
+    height: 100%;
+    min-height: 0px;
+    overflow: hidden;
+    @media (max-width: 1200px) {
+        position: static;
+        grid-column: 1/-1;
+    }
+    &__header{
+        padding-bottom: $space-xs;
+        border-bottom: $border-width solid $color-text;
+    }
+    &__title{
+        font-size: $fs-h3;
+    }
+    &__items{
+        overflow-y: auto;
+        min-height: max-content;
+        display: flex;
+        flex-direction: column;
+        gap: $space-xs;
+        font-size: $fs-specs;
+        color: rgba($color-text, 0.65);
+        scrollbar-width: none;
+        &::-webkit-scrollbar{
+            display: none;
+        }
+
+    }
+    &__item{
+        display: grid;
+        grid-template-columns: 56px minmax(0, 1fr) auto;
+        align-items: center;
+        gap: $space-sm;
+        padding: $space-sm;
+        border: $border-width solid rgba($color-text, 0.1);
+    }
+    &__item-image{
+        width: 56px;
+        height: 50px;
+        object-fit: contain;
+        flex-shrink: 0;
+    }
+
+    &__item-info{
+        display: flex;
+        flex-direction: column;
+        gap: $space-xs;
+        min-width: 0;
+    }
+    &__item-name{
+        font-family: $font-heading;
+        font-size: $fs-specs;
+        color: $color-text;
+        line-height: 1.3;
+        overflow-wrap: anywhere;
+    }
+
+    &__item-price{
+        font-family: $font-display;
+        font-size: $fs-specs;
+        font-weight: $fw-bold;
+        color: $color-primary;
+        white-space: nowrap;
+    }
+
+    &__quantity{
+        display: flex;
+        align-items: center;
+        gap: $space-xs;
+        margin-top: $space-xs;
+    }
+    &__quantity-btn{
+        width: 26px;
+        height: 26px;
+        border: $border-width solid rgba($color-text, 0.2);
+        background-color: $color-bg;
+        color: $color-text;
+        cursor: pointer;
+        font-weight: $fw-bold;
+    }
+    &__remove-btn{
+        border: none;
+        background: transparent;
+        color: $color-danger;
+        font-size: $fs-specs;
+        cursor: pointer;
+        padding: $space-xs;
+        white-space: nowrap;
+    }
+    &__quantity-value{
+        min-width: 20px;
+        text-align: center;
+        font-family: $font-heading;
+        font-weight: $fw-bold;
+    }
+    &__divider{
+        border: none;
+        border-top: $border-width solid rgba($color-text,  0.08);
+        margin: 0;
+    }
+    &__shipping{
+        display: flex;
+        flex-direction: column;
+        gap: $space-sm;
+    }
+    &__subtitle{
+        font-size: $fs-product;
+    }
+
+    &__shipping-options{
+        display: flex;
+        flex-direction: column;
+        gap: $space-xs;
+    }
+    &__shipping-option{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: $space-xs;
+        background-color: $color-bg;
+        border: $border-width solid rgba($color-text, 0.1);
+        font-size: $fs-specs;
+        cursor: pointer;
+    }
+    &__shipping-label{
+        font-family: $font-heading;
+        display: flex;
+        align-items: center;
+        gap: $space-xs;
+    }
+    &__radio{
+        accent-color: $color-primary;
+    }
+    &__shipping-price{
+        font-family: $font-display;
+        color: $color-primary;
+    }
+    &__summary{
+        display: flex;
+        flex-direction: column;
+        gap: $space-xs;
+        padding: $space-sm;
+        border: $border-width solid rgba($color-text, 0.08);
+    }
+    &__summary-row{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        font-size: $fs-specs;
+        &--total{
+            font-size: $fs-product;
+            font-weight: $fw-bold;
+            padding-top: $space-xs;
+            margin-top: $space-xs;
+            border-top: $border-width dashed rgba($color-text, 0.15);
+        }
+    }
+    &__summary-value {
+        font-family: $font-heading;
+        font-weight: $fw-bold;
+    }
+}

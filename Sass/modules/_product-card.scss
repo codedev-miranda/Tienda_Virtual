@@ -1,0 +1,109 @@
+@use '../theme/theme-light' as *;
+@use '../theme/tokens'  as *;
+
+.product-card{
+    background-color: #fff;
+    border: $border-width solid rgba($color-text, 0.1);
+    padding: $space-sm;
+    display: flex;
+    flex-direction: column;
+    gap: $space-xs;
+    transition: transform $transition-base, box-shadown $transition-base, border-color $transition-base;
+    @media (max-width: 600px) {
+        max-width: 320px;
+        width: 100%;
+    }
+    &:hover{
+        transform: translateY(-4px);
+        border-color: rgba($color-primary, 0.4);
+        box-shadow: 0 10px 24px rgba($color-text, 0.08);
+    }
+    &__header{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: $space-xs;
+    }
+    &__tag{
+        background-color: $color-primary;
+        color: #fff;
+        font-family: $font-display;
+        font-size: $fs-tag;
+        font-weight: $fw-regular;
+        line-height: $lh-none;
+        letter-spacing: $ls-tag;
+        text-transform: uppercase;
+        padding: 4px 8px;
+    }
+    &__stars{
+        display: flex;
+        align-items: center;
+        gap: 2px;
+        font-size: $fs-tag;
+        color: $color-accent;
+    }
+    &__img{
+        width: 100%;
+        aspect-ratio: 4/3;
+        object-fit: contain;
+        background-color: $color-bg;
+        padding: $space-xs;
+    }
+    &__content{
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+        flex-grow: 1;
+    }
+    &__title{
+        font-family: $font-primary;
+        font-size: $fs-product;
+        font-weight: $fw-regular;
+        line-height: $lh-product;
+        color: $color-text;
+    }
+    &__description{
+        font-family: $font-primary;
+        font-size: $fs-specs;
+        font-weight: $fw-regular;
+        line-height: $lh-specs;
+        color: rgba($color-text, 0.7);
+    }
+    &__footer{
+        margin-top: $space-xs;
+        padding-top: $space-xs;
+        border-top: $border-width solid rgba($color-text, 0.08);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: $space-xs;
+    }
+    &__price-group{
+        display: flex;
+        flex-direction: column;
+    }
+    &__price-label{
+        font-size: $fs-tag;
+        color: rgba($color-text, 0.6);
+    }
+    &__price{
+        font-family: $font-heading;
+        font-size: $fs-price;
+        font-weight: $fw-bold;
+        line-height: $lh-price;
+        color: $color-text;
+    }
+    &__add-btn{
+        width: 45px;
+        height: 45px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        background-color: $color-primary;
+        color: #fff;
+        transition: background-color $transition-base;
+        &:hover{
+            background-color: $color-accent;
+        }
+    }
+}

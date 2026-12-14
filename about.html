@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Monomaniac+One&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/c82bca5b50.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="Sass/style.css">
+    <title>Nosotros</title>
+</head>
+<body>
+    <header class="header">
+        <div class="navbar">
+            <a class="navbar__brand" href="index.html">
+                <img class="navbar__logo" src="assets/img/logo/Logo tecnológico NexaTech con órbita azul.png" alt="Logo de la tienda">
+            </a>
+            <button class="navbar__toggle" id="menuToggle" type="button" aria-label="Abrir menú" aria-expanded="false">
+                    <i class="fa-solid fa-bars"></i>
+            </button>
+            <nav class="navbar__nav">
+                <ul class="navbar__list">
+                    <li class="navbar__item">
+                        <a class="navbar__link navbar__link--active" href="index.html">Inicio</a>
+                    </li>
+
+                    <li class="navbar__item">
+                        <a class="navbar__link" href="store.html">Tienda</a>
+                    </li>
+
+                    <li class="navbar__item">
+                        <a class="navbar__link" href="about.html">Nosotros</a>
+                    </li>
+
+
+                    <li class="navbar__item">
+                        <a class="navbar__link" href="contact.html">Contáctanos</a>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="navbar__actions">
+
+                <a class="navbar__action-link navbar__action-link--cart" href="#" aria-label="Carrito">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span class="navbar__cart-count" id="cartCount">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+    <main class="about">
+        <section class="about-hero">
+            <h1 class="about-hero__title">Quiénes Somos</h1>
+            <div class="about-hero__content">
+                <h2 class="about-hero__baner">Impulsando tu pasión por la tecnología</h2>
+                <p class="about-hero__description">
+                    Llevamos años ofreciendo la mejor calidad en laptops, PCs de escritorio, celulares y periféricos en todo el Perú, con garantía oficial y envíos rápidos a nivel local y provincia.
+                </p>
+                <a class="btn btn--primary about-hero__btn" href="store.html">VER CATÁLOGO</a>
+            </div>
+            <div class="about-hero__media">
+                <img class="about-hero__img" src="assets/img/banners/Showroom tecnológico NexaCore en azul.webp" alt="Showroom y equipos tecnológicos">
+            </div>
+        </section>
+
+        <section class="stats">
+            <div class="stats__grid">
+                <h2 class="stats__title">Nuestras cifras</h2>
+                <article class="stats__card">
+                    <span class="stats__number">+10K</span>
+                    <p class="stats__label">Equipos entregados</p>
+                </article>
+                <article class="stats__card">
+                    <span class="stats__number">100%</span>
+                    <p class="stats__label">Clientes satisfechos</p>
+                </article>
+                <article class="stats__card">
+                    <span class="stats__number">24/7</span>
+                    <p class="stats__label">Soporte Técnico</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="mission-vision">
+            <h2 class="mission-vision__title">Misión y Visión</h2>
+            <div class="mission-vision__container">
+                <div class="mission-vision__media">
+                    <img class="mission-vision__img" src="assets/img/banners/Técnico reparando portátil en NexaCore.webp" alt="Equipo de soporte y tecnología">
+                </div>
+                <div class="mission-vision__cards">
+                    <article class="mission-vision__card">
+                        <div class="mission-vision__card-content">
+                            <span class="mission-vision__icon">
+                                <i class="fa-solid fa-bullseye"></i>
+                            </span>
+                            <div class="mission-vision__body">
+                                <h3 class="mission-vision__card-title">Nuestra Misión</h3>
+                                <p class="mission-vision__description">
+                                    Proveer tecnología de la más alta calidad y accesibilidad a todo el Perú, facilitando el desarrollo y conectividad de nuestros clientes con asesoría experta y la mayor confianza.
+                                </p>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="mission-vision__card">
+                        <div class="mission-vision__card-content">
+                            <span class="mission-vision__icon">
+                                <i class="fa-solid fa-eye"></i>
+                            </span>
+                            <div class="mission-vision__body">
+                                <h3 class="mission-vision__card-title">Nuestra Visión</h3>
+                                <p class="mission-vision__description">
+                                    Ser el e-commerce de tecnología líder a nivel nacional, reconocido por nuestra innovación, excelente servicio postventa y por ser el aliado tecnológico número uno del país.
+                                </p>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="values">
+            <div class="values__header">
+                <h2 class="values__title">Nuestros Valores</h2>
+                <p class="values__subtitle">
+                    Compromiso real en cada compra, asesoría y envío a todo el país.
+                </p>
+            </div>
+
+            <div class="values__grid">
+                <article class="values__card">
+                    <span class="values__icon">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </span>
+                    <h3 class="values__card-title">Calidad Garantizada</h3>
+                    <p class="values__description">
+                        Trabajamos únicamente marcas oficiales y productos sellados con garantía de fábrica de 12 meses.
+                    </p>
+                </article>
+
+                <article class="values__card">
+                    <span class="values__icon">
+                        <i class="fa-solid fa-headset"></i>
+                    </span>
+                    <h3 class="values__card-title">Soporte Especializado</h3>
+                    <p class="values__description">
+                        Te asesoramos antes y después de tu compra para elegir el hardware ideal según tu trabajo o gaming.
+                    </p>
+                </article>
+
+                <article class="values__card">
+                    <span class="values__icon">
+                        <i class="fa-solid fa-truck-fast"></i>
+                    </span>
+                    <h3 class="values__card-title">Envíos Seguros</h3>
+                    <p class="values__description">
+                        Despachos rápidos con embalaje reforzado: tarifa local S/ 5.00 y envíos asegurados a provincia S/ 15.00.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <section class="about-experts">
+            <h2 class="about-experts__title">Nuestra tienda y el equipo de expertos tecnológicos</h2>
+            <div class="about-experts__card">
+                <div class="about-experts__media">
+                    <img class="about-experts__img" src="assets/img/banners/Gemini_Generated_Image_awb9mdawb9mdawb9.webp" alt="Especialistas en hardware y armado de PCs">
+                </div>
+                <div class="about-experts__content">
+                    <h3 class="about-experts__card-title">Asesoría de Expertos</h3>
+                    <p class="about-experts__description">
+                        Contamos con especialistas en armado de PCs, soporte de laptops, celulares y configuración de periféricos listos para ayudarte a encontrar el equipo exacto que necesitas en todo el Perú.
+                    </p>
+                    <a class="btn btn--primary about-experts__btn" href="contact.html">CONTÁCTANOS</a>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="footer__top">
+            <div class="footer__col footer__col--brand">
+                <a class="footer__logo" href="index.html">
+                    <img class="footer__logo-img" src="assets/img/banners/Logotipo NexaTech en azul y blanco (1).webp" alt="logo-empresa">
+                </a>
+                <p class="footer__description">
+                    Tu tienda especialista en laptops, PCs, celulares y periféricos con envíos a todo el Perú.
+                </p>
+            </div>
+            <div class="footer__col">
+                <h3 class="footer__title">ENLACES RÁPIDOS</h3>
+                <nav class="footer__nav">
+                    <ul class="footer__list">
+                        <li class="footer__item">
+                            <a class="footer__link" href="index.html">Inicio</a>
+                        </li>
+                        <li class="footer__item">
+                            <a class="footer__link" href="store.html">Tienda</a>
+                        </li>
+                        <li class="footer__item">
+                            <a class="footer__link" href="about.html">Nosotros</a>
+                        </li>
+                        <li class="footer__item">
+                            <a class="footer__link" href="contact.html">Contáctanos</a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="footer__col">
+                <h3 class="footer__title">HORARIO Y ZONAS</h3>
+                <ul class="footer__list">
+                    <li class="footer__item">Lun - Vie: 9:00 AM - 7:00 PM</li>
+                    <li class="footer__item">Sábados: 9:30 AM - 3:00 PM</li>
+                    <li class="footer__item">Recojo en Tienda: S/ 0.00</li>
+                    <li class="footer__item">Envío Local: S/ 5.00</li>
+                    <li class="footer__item">Envío Provincia: S/ 15.00</li>
+                </ul>
+            </div>
+            <div class="footer__col">
+                <h3 class="footer__title">MÉTODOS DE PAGO ACEPTADOS</h3>
+                <ul class="footer__payments">
+                    <li class="footer__payment-badge">VISA</li>
+                    <li class="footer__payment-badge">MASTERCARD</li>
+                    <li class="footer__payment-badge">YAPE</li>
+                    <li class="footer__payment-badge">PLIN</li>
+                    <li class="footer__payment-badge">TRANSFERENCIA</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer__bottom">
+            <p class="footer__copyright">
+                © 2026 text_text PERÚ - <span class="footer__rights">Todos los derechos reservados</span>
+            </p>
+            <span class="footer__developer">Desarrollador: Miranda Torres Cristofer</span>
+        </div>
+    </footer>
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>

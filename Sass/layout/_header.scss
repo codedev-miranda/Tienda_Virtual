@@ -1,0 +1,10 @@
+@use '../theme/tokens' as *;
+@use '../theme/theme-light' as *;
+
+.header{
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: $color-bg;
+    border-bottom: $border-width solid rgba($color-text, 0.1);
+}

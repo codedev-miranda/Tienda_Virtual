@@ -1,0 +1,48 @@
+@use '../theme/theme-light' as *;
+@use '../theme/tokens' as *;
+
+.about-hero{
+    width: 90%;
+    padding: $space-xl 0;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: center;
+    gap: $space-lg;
+    @media (max-width: 900px) {
+        grid-template-columns: 1fr;
+    }
+    &__content{
+        display: flex;
+        flex-direction: column;
+        gap: $space-lg;
+    }
+    &__btn{
+        width: fit-content;
+    }
+    &__title{
+        grid-column: span 2;
+        text-align: center;
+        align-items: center;        
+        color: $color-primary;
+        font-family: $font-display;
+        font-size: $fs-h3;  
+        letter-spacing: 3px;
+        text-transform: uppercase;
+        @media (max-width: 900px) {
+            grid-column: span 1;
+        }
+    }
+    &__description{
+        color: rgba($color-text, 0.75);
+        max-width: 58ch;
+    }
+    &__media{
+        width: 100%;
+    }
+    &__img{
+        width: 100%;
+        aspect-ratio: 16/10;
+        object-fit: cover;
+    }
+}

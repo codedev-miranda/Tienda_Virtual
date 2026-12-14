@@ -1,0 +1,68 @@
+@use '../theme/theme-light' as *;
+@use '../theme/tokens' as *;
+
+.bestsellers{
+    width: 90%;
+    margin: 0 auto;
+    padding: $space-lg $space-md;
+    display: flex;
+    flex-direction: column;
+    gap: $space-md;
+    &__content{
+        display: flex;
+        flex-direction: column;
+        gap: $space-xs;
+    }
+    &__description{
+        color: rgba($color-text, 0.75);
+        max-width: 60ch;
+    }
+    &__cards{
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        width: 100%;
+        gap: $space-md;
+        &::-webkit-scrollbar{
+            display: none;
+        }
+        @media (max-width: 1024px) {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+        @media (max-width: 600px) {
+            grid-template-columns: 1fr;
+            justify-content: center;
+        }
+        .product-card{
+            scroll-snap-align: start;
+        }
+    }
+    &__slider{
+        position: relative;
+        display: flex;
+        align-items: center;
+    }
+    &__arrow{
+        position: absolute;
+        z-index: 2;
+        width: 40px;
+        height: 40px;
+        border-radius: $radius-full;
+        background-color: $color-primary;
+        color: #fff;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        transform: background-color $transition-base;
+        &:hover{
+            background-color: $color-accent;
+        }
+        &--prev{
+            left: -16px;
+        }
+        &--next{
+            right: -16px;
+        }
+    }
+
+}

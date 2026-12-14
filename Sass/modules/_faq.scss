@@ -1,0 +1,60 @@
+@use '../theme/theme-light' as *;
+@use '../theme/tokens' as *;
+
+.faq{
+    width: 90%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: $space-md;
+    padding-top: $space-md;
+    &__title{
+        text-align: center;
+        color: $color-text;
+    }
+    &__list{
+        max-width: 820px;
+        width: 100%;
+        margin: 0 auto;
+        display: flex;
+        flex-direction: column;
+        gap: $space-sm;
+    }
+    &__item{
+        background-color: #fff;
+        border: $border-width solid rgba($color-text, 0.1);
+        padding: $space-md;
+        &[open] .faq__question::after {
+            font-size: $fs-price;
+            content: '−';
+        }
+    }
+    &__question{
+        list-style: none;
+        cursor: pointer;
+        font-weight: 600;
+        color: $color-text;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: $space-sm;
+        &::-webkit-details-marker {
+            display: none;
+        }
+
+        &::after {
+            content: '+';
+            font-family: $font-display;
+            font-size: $fs-price;
+            color: $color-primary;
+        }
+    }
+    &__answer{
+        margin-top: $space-sm;
+        padding-top: $space-sm;
+        border-top: $border-width solid rgba($color-text, 0.1);
+        font-size: $fs-specs;
+        line-height: $lh-specs;
+        color: rgba($color-text, 0.75);
+    }
+}

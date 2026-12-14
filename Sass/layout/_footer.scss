@@ -1,0 +1,35 @@
+@use '../theme/theme-light' as *;
+@use '../theme/tokens' as *;
+
+.footer{
+    background: $color-text;
+    color: $color-bg;
+    padding: $space-xl $space-md $space-md;
+    margin-top: $space-xl;
+    &__top{
+        max-width: 90%;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
+        gap: $space-lg;
+        padding-bottom: $space-lg;
+        border-bottom: $border-width solid rgba($color-bg, 0.15);
+        @media (max-width: 992px) {
+            grid-template-columns: repeat(2, 1fr);
+        }
+        @media (max-width: 562px) {
+            grid-template-columns: 1fr;
+        }
+    }
+    &__bottom{
+        max-width: 90%;
+        margin: 0 auto;
+        padding: $space-md;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: $space-sm;
+        font-size: $fs-specs;
+    }
+}

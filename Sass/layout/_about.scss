@@ -1,0 +1,10 @@
+@use '../theme/tokens' as *;
+
+.about{
+    display: flex;
+    flex-direction: column;
+    gap: $space-xl;
+    @media (max-width: 600px) {
+        width: 100%;
+    }
+}

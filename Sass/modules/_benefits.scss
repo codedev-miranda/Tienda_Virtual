@@ -1,0 +1,78 @@
+@use '../theme/theme-light' as *;
+@use '../theme/tokens' as *;
+
+.benefits{
+    width: 90%;
+    margin: 0 auto;
+    padding: $space-lg $space-md;
+    background-color: $color-bg;
+    &__container{
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: $space-md;
+        @media (max-width: 1024px) {
+            grid-template-columns: repeat(2, 1fr);
+        }
+        @media (max-width: 576px) {
+            grid-template-columns: 1fr;
+        }
+    }
+    &__card{
+        background-color: #fff;
+        border: $border-width solid rgba($color-text, 0.1);
+        padding: $space-md;
+        display: flex;
+        align-items: flex-start;
+        gap: $space-sm;
+        &--highlight{
+            border-color: $color-primary;
+            background-color: rgba($color-primary, 0.05);
+        }
+    }
+    &__number{
+        flex-shrink: 0;
+        width: 48px;
+        height: 48px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        background-color: rgba($color-text, 0.12);
+        border: $border-width solid rgba($color-text, 0.25);
+        font-family: $font-display;
+        font-size: $fs-product;
+        line-height: $lh-none;
+        color: $color-text;
+        &--check{
+            background-color: $color-primary;
+            border-color: $color-primary;
+            color: #fff;
+        }
+    }
+    &__content{
+        display: flex;
+        flex-direction: column;
+        gap: $space-xs;
+    }
+    &__tag{
+        font-family: $font-display;
+        font-size: $fs-tag;
+        letter-spacing: $ls-tag;
+        color: rgba($color-text, 0.55);
+    }
+    &__title{
+        font-family: $font-primary;
+        font-size: $fs-product;
+        font-weight: $fw-bold;
+        line-height: $lh-product;
+        color: $color-text;
+    }
+    &__price{
+        display: block;
+        color: $color-primary;
+    }
+    &__description{
+        font-size: $fs-specs;
+        line-height: $lh-specs;
+        color: rgba($color-text, 0.75);
+    }
+}

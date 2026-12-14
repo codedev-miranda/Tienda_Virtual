@@ -1,0 +1,95 @@
+@use '../theme/theme-light' as *;
+@use '../theme/tokens' as *;
+
+.contact-info{
+    display: flex;
+    flex-direction: column;
+    gap: $space-md;
+    &__card{
+        background-color: #fff;
+        border: $border-width solid rgba($color-text, 0.1);
+        padding: $space-md;
+        display: flex;
+        flex-direction: column;
+        gap: $space-md;
+    }
+    &__title{
+        color: $color-text;
+    }
+    &__list{
+        display: flex;
+        flex-direction: column;
+        gap: $space-sm;
+    }
+    &__item{
+        display: flex;
+        align-items: flex-start;
+        gap: $space-sm;
+    }
+    &__icon{
+        flex-shrink: 0;
+        width: 38px;
+        height: 38px;
+        background-color: rgba($color-primary, 0.12);
+        color: $color-primary;
+        font-family: $font-display;
+        font-size: $fs-tag;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+    }
+    &__text{
+        display: flex;
+        flex-direction: column;
+        gap: 2px;
+        font-size: $fs-specs;
+        line-height: $lh-specs;
+    }
+    &__label{
+        font-weight: 600;
+        color: $color-text;
+    }
+    &__link{
+        color: $color-primary;
+        transition: color $transition-base;
+        :hover{
+            color: $color-accent;
+        }
+    }
+    &__schedule{
+        color: rgba($color-text, 0.75);
+    }
+    &__zones{
+        display: flex;
+        flex-direction: column;
+        gap: $space-md;
+    }
+    &__zone{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 10px 12px;
+        border: $border-width solid rgba($color-text, 0.12);
+        font-size: $fs-specs;
+    }
+    &__zone-name{
+        color: rgba($color-text, 0.85);
+        font-weight: $fw-bold;
+    }
+    &__zone-price{
+        font-family: $font-display;
+        color: $color-primary;
+    }
+    &__map{
+        width: 100%;
+        height: 200px;
+        overflow: hidden;
+        border: $border-width solid rgba($color-text, 0.12);
+    }
+    &__iframe{
+        width: 100%;
+        height: 100%;
+        border: 0;
+        
+    }
+}
